@@ -1,0 +1,2 @@
+experiment_id,task,input,system_instruction,output_schema,model_or_tool,temperature_or_mode,result,format_pass,factual_issue,human_edit_minutes,failure_type,notes
+EXP-001,会议行动清单,合成会议记录甲,只依据输入输出行动清单,task owner deadline evidence,示例模型,固定模式,"[{""task"":""整理初稿"",""owner"":""角色甲"",""deadline"":null,""evidence"":""合成会议记录甲""}]",true,无,2,无,示例数据仅用于填写方式

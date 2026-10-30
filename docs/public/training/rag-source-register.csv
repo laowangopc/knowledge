@@ -1,0 +1,2 @@
+source_id,title,source_url,owner,license_or_authority,permission_level,version,effective_date,expiry_date,last_verified,chunk_strategy,sensitive_data,notes
+SRC-001,合成制度说明,https://example.invalid/synthetic-policy-v1,示例责任角色,公开合成样本,实验可用,v1,2026-01-01,2026-12-31,2026-08-16,按二级标题切分,无,示例来源不代表真实组织资料

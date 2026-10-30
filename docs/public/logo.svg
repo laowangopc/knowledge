@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="AI Knowledge">
+  <defs>
+    <linearGradient id="tile" x1="9" y1="7" x2="55" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f8fdff"/>
+      <stop offset=".52" stop-color="#dff7ff"/>
+      <stop offset="1" stop-color="#eee7ff"/>
+    </linearGradient>
+    <linearGradient id="line" x1="16" y1="15" x2="50" y2="47" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#16d5e8"/>
+      <stop offset=".55" stop-color="#2f80ed"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+    <linearGradient id="book" x1="14" y1="42" x2="51" y2="55" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#10c7df"/>
+      <stop offset=".55" stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="1.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect x="5" y="5" width="54" height="54" rx="16" fill="url(#tile)" opacity=".96"/>
+  <rect x="5.8" y="5.8" width="52.4" height="52.4" rx="15.2" fill="none" stroke="#ffffff" stroke-width="2.4" opacity=".8"/>
+  <rect x="6.2" y="6.2" width="51.6" height="51.6" rx="15" fill="none" stroke="#9bdcf4" stroke-width="1" opacity=".55"/>
+
+  <path d="M18.2 33.6c-4.2-1.3-6.3-5.9-4.2-9.5 1.2-2.1 3.1-3.2 5.5-3.1 1.2-4.6 5.5-7.7 10.1-7.1 2 .3 3.7 1.1 5.1 2.4 2-1.2 4.4-1.4 6.6-.5 3.6 1.5 5.2 5.4 4.2 8.9 2.7 1.1 4.5 3.5 4.5 6.4 0 4-3.2 7.1-7.2 7.1H22.3c-1.5 0-2.9-.3-4.1-.6" fill="none" stroke="url(#line)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <path d="M19 31.8 26 26l7.2 5.3 7.7-8.7" fill="none" stroke="url(#line)" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M25.8 26v11.3M33.2 31.3v6M40.9 22.6v14.7" fill="none" stroke="url(#line)" stroke-width="2.7" stroke-linecap="round"/>
+  <path d="M33.2 31.3h8.5c2.3 0 4.2 1.9 4.2 4.2v1.4" fill="none" stroke="url(#line)" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <g filter="url(#softGlow)">
+    <circle cx="19" cy="31.8" r="2.3" fill="#67e8f9"/>
+    <circle cx="26" cy="26" r="2.3" fill="#22d3ee"/>
+    <circle cx="33.2" cy="31.3" r="2.3" fill="#38bdf8"/>
+    <circle cx="40.9" cy="22.6" r="2.3" fill="#60a5fa"/>
+    <circle cx="45.9" cy="36.9" r="2.3" fill="#a78bfa"/>
+  </g>
+
+  <path d="M31.7 43.8c-4.7-4-11.3-5.2-17.5-3.2v10.6c6.5-2 12.6-.8 17.5 3 4.9-3.8 11-5 17.5-3V40.6c-6.2-2-12.8-.8-17.5 3.2Z" fill="#fff" opacity=".95"/>
+  <path d="M31.7 43.8c-4.7-4-11.3-5.2-17.5-3.2v10.6c6.5-2 12.6-.8 17.5 3 4.9-3.8 11-5 17.5-3V40.6c-6.2-2-12.8-.8-17.5 3.2Z" fill="none" stroke="url(#book)" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M31.7 44v10.1M17.8 44.3c4.9-.9 9.5 0 13.9 3.1M45.6 44.3c-4.9-.9-9.5 0-13.9 3.1" fill="none" stroke="#9bdcf4" stroke-width="1.25" stroke-linecap="round"/>
+  <circle cx="31.7" cy="43.8" r="3.5" fill="#eaffff" opacity=".85" filter="url(#softGlow)"/>
+</svg>

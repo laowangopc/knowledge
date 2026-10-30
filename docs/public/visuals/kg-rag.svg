@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">知识图谱、向量库与 RAG</title>
+  <desc id="desc">向量库负责相似检索，知识图谱负责关系路径，LLM 负责表达和生成。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#edfffd"/></linearGradient>
+    <linearGradient id="p" x1="0" x2="1"><stop stop-color="#1476ff"/><stop offset="1" stop-color="#08a6b6"/></linearGradient>
+  </defs>
+  <rect width="1200" height="520" rx="34" fill="url(#bg)"/>
+  <g font-family="Arial,'Microsoft YaHei',sans-serif">
+    <text x="70" y="72" fill="#132238" font-size="30" font-weight="900">RAG 回答“找证据”，知识图谱回答“关系怎么连”</text>
+    <g fill="#fff" stroke="#b9e9f7" stroke-width="2">
+      <rect x="80" y="136" width="280" height="140" rx="24"/>
+      <rect x="460" y="136" width="280" height="140" rx="24"/>
+      <rect x="840" y="136" width="280" height="140" rx="24"/>
+    </g>
+    <g text-anchor="middle">
+      <text x="220" y="190" fill="#1476ff" font-size="26" font-weight="900">向量库</text>
+      <text x="600" y="190" fill="#1476ff" font-size="26" font-weight="900">知识图谱</text>
+      <text x="980" y="190" fill="#1476ff" font-size="26" font-weight="900">LLM</text>
+      <text x="220" y="228" fill="#526174" font-size="18">相似内容召回</text>
+      <text x="600" y="228" fill="#526174" font-size="18">实体、关系、规则路径</text>
+      <text x="980" y="228" fill="#526174" font-size="18">组织语言和生成答案</text>
+    </g>
+    <g stroke="#41c7e8" stroke-width="4" fill="none" opacity="0.8">
+      <path d="M360 206h100" fill="none"/><path d="M740 206h100" fill="none"/>
+    </g>
+    <g fill="#27d3f2">
+      <circle cx="520" cy="344" r="13"/><circle cx="640" cy="318" r="13"/><circle cx="710" cy="386" r="13"/><circle cx="575" cy="410" r="13"/>
+    </g>
+    <g stroke="#1476ff" stroke-width="3" opacity="0.7">
+      <path d="M520 344l120-26 70 68-135 24 65-92" fill="none"/>
+    </g>
+    <rect x="222" y="430" width="756" height="54" rx="20" fill="url(#p)" opacity="0.95"/>
+    <text x="600" y="465" text-anchor="middle" fill="#fff" font-size="22" font-weight="800">最佳实践：RAG 给证据，KG 给结构，LLM 给表达，Agent 负责流程</text>
+  </g>
+</svg>

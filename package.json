@@ -1,0 +1,22 @@
+{
+  "name": "ai-knowledge-vitepress",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "docs:dev": "vitepress dev docs --host 127.0.0.1",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview --host 127.0.0.1 docs",
+    "test:training": "node --test tests/training-*.test.mjs",
+    "test:site": "node --test tests/playwright-config.test.mjs && playwright test tests/site-smoke.spec.mjs",
+    "test:visual": "playwright test tests/home-hero-layout.regression-1.spec.mjs tests/showcase-grid-empty-tracks.regression-1.spec.mjs --project=desktop"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.55.0",
+    "vitepress": "^1.6.4"
+  },
+  "dependencies": {
+    "@fontsource-variable/geist": "5.3.0",
+    "gsap": "3.15.0"
+  }
+}

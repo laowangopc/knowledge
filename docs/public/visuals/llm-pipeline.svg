@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">LLM 训练与应用流水线</title>
+  <desc id="desc">展示数据清洗、Tokenization、预训练、后训练、RAG、Agent 和评估的关系。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#f0fbff"/></linearGradient>
+    <linearGradient id="p" x1="0" x2="1"><stop stop-color="#1476ff"/><stop offset="1" stop-color="#08a6b6"/></linearGradient>
+  </defs>
+  <rect width="1200" height="520" rx="34" fill="url(#bg)"/>
+  <g font-family="Arial,'Microsoft YaHei',sans-serif">
+    <text x="68" y="72" fill="#132238" font-size="30" font-weight="900">LLM 不只是“一个模型”，而是一条训练与应用链路</text>
+    <g transform="translate(60 126)">
+      <g fill="#fff" stroke="#b9e9f7" stroke-width="2">
+        <rect width="150" height="92" rx="20"/><rect x="180" width="150" height="92" rx="20"/><rect x="360" width="150" height="92" rx="20"/>
+        <rect x="540" width="150" height="92" rx="20"/><rect x="720" width="150" height="92" rx="20"/><rect x="900" width="150" height="92" rx="20"/>
+      </g>
+      <g fill="#132238" font-size="21" font-weight="800" text-anchor="middle">
+        <text x="75" y="42">数据</text><text x="255" y="42">清洗</text><text x="435" y="42">Token</text><text x="615" y="42">预训练</text><text x="795" y="42">后训练</text><text x="975" y="42">评估</text>
+      </g>
+      <g fill="#526174" font-size="15" text-anchor="middle">
+        <text x="75" y="68">网页/代码/文档</text><text x="255" y="68">去重/过滤/配比</text><text x="435" y="68">切分与上下文成本</text><text x="615" y="68">next token</text><text x="795" y="68">SFT/RLHF/DPO</text><text x="975" y="68">质量/安全/成本</text>
+      </g>
+      <g stroke="#41c7e8" stroke-width="4" opacity="0.8">
+        <path d="M150 46h30" fill="none"/><path d="M330 46h30" fill="none"/><path d="M510 46h30" fill="none"/><path d="M690 46h30" fill="none"/><path d="M870 46h30" fill="none"/>
+      </g>
+    </g>
+    <g transform="translate(170 300)">
+      <rect width="860" height="110" rx="28" fill="url(#p)" opacity="0.95"/>
+      <text x="430" y="46" text-anchor="middle" fill="#fff" font-size="25" font-weight="900">应用层：Prompt / RAG / 微调 / Agent / 工具调用</text>
+      <text x="430" y="78" text-anchor="middle" fill="#e8fbff" font-size="18">PM 先判断：事实更新频繁看 RAG，需要格式稳定看微调，需要跨系统行动看 Agent</text>
+    </g>
+  </g>
+</svg>

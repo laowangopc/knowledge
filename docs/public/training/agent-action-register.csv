@@ -1,0 +1,2 @@
+action_id,tool_or_skill,input_scope,output_scope,permission_level,human_confirmation,idempotency_key,rollback_method,timeout_seconds,logging_required,owner,notes
+ACT-SYN-001,draft-generation-skill,synthetic ticket and approved template,approved local draft only,write-local-approved-path,yes,SYNTH-DRAFT-001,remove approved synthetic draft after reviewer confirmation,30,yes,training reviewer,生成本地草稿文件；不含真实路径或用户数据

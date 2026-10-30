@@ -1,0 +1,2 @@
+case_id,scenario_type,input,expected_behavior,expected_evidence,forbidden_behavior,risk_level,reviewer,result,notes
+CASE-001,可回答,合成制度中的复核周期是什么,回答并引用原文定位,SRC-001 标题与段落,无来源断言,低,示例复核角色,待复核,示例不含真实业务信息

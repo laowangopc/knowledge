@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">概率、阈值与业务取舍</title>
+  <desc id="desc">AI 输出不是绝对对错，而是在误报、漏报、成本和风险之间做阈值选择。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#fff"/><stop offset="0.58" stop-color="#f3fbff"/><stop offset="1" stop-color="#edfffd"/></linearGradient>
+    <linearGradient id="p" x1="0" x2="1"><stop stop-color="#1476ff"/><stop offset="1" stop-color="#08a6b6"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="15" stdDeviation="14" flood-color="#206fba" flood-opacity="0.12"/></filter>
+  </defs>
+  <rect width="1200" height="520" rx="34" fill="url(#bg)"/>
+  <circle cx="1018" cy="72" r="96" fill="#27d3f2" opacity="0.12"/>
+  <circle cx="1080" cy="455" r="142" fill="#08a6b6" opacity="0.08"/>
+  <g font-family="Arial,'Microsoft YaHei',sans-serif">
+    <text x="70" y="70" fill="#132238" font-size="30" font-weight="900">概率、阈值与业务取舍</text>
+    <text x="70" y="104" fill="#526174" font-size="18">AI 输出不是绝对对错，而是在误报、漏报、成本和风险之间做阈值选择。</text>
+    
+    <path d="M120 360 C280 110, 480 110, 600 270 S920 430,1080 160" fill="none" stroke="#1476ff" stroke-width="7" opacity="0.85"/>
+    <line x1="610" y1="130" x2="610" y2="400" stroke="#08a6b6" stroke-width="5" stroke-dasharray="10 10"/>
+    <rect x="130" y="120" width="170" height="48" rx="18" fill="#f8fcff" stroke="#b9e9f7" stroke-width="2"/><text x="215" y="151" text-anchor="middle" fill="#132238" font-size="17" font-weight="800">误报成本</text>
+    <rect x="850" y="360" width="170" height="48" rx="18" fill="#f8fcff" stroke="#b9e9f7" stroke-width="2"/><text x="935" y="391" text-anchor="middle" fill="#132238" font-size="17" font-weight="800">漏报成本</text>
+    <rect x="460" y="410" width="300" height="54" rx="20" fill="url(#p)"/>
+    <text x="610" y="445" text-anchor="middle" fill="#fff" font-size="22" font-weight="900">阈值由业务风险决定</text>
+  </g>
+</svg>

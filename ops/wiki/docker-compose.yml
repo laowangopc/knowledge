@@ -1,0 +1,17 @@
+services:
+  wiki:
+    image: caddy:2.10-alpine
+    container_name: prj-202608-003-wiki
+    restart: unless-stopped
+    volumes:
+      - ./current/site:/srv:ro
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+    networks:
+      edge:
+        aliases:
+          - prj-202608-003-wiki
+
+networks:
+  edge:
+    external: true
+    name: geo-saas-staging_edge

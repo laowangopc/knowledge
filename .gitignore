@@ -1,0 +1,17 @@
+.vercel
+node_modules
+docs/.vitepress/dist
+docs/.vitepress/cache
+output/playwright
+test-results/
+.playwright-cli
+.worktrees/
+npm-debug.log*
+
+# Generated output and internal browser evidence
+outputs/
+output/
+.gstack/
+.env
+.env.*
+!.env.example

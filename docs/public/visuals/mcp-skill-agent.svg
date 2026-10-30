@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">MCP、Tool、Skill 与 Agent 关系</title>
+  <desc id="desc">MCP 是连接器，Tool 是动作，Skill 是岗位作业卡，Agent 是执行者。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#edfffd"/></linearGradient>
+    <linearGradient id="p" x1="0" x2="1"><stop stop-color="#1476ff"/><stop offset="1" stop-color="#08a6b6"/></linearGradient>
+  </defs>
+  <rect width="1200" height="520" rx="34" fill="url(#bg)"/>
+  <g font-family="Arial,'Microsoft YaHei',sans-serif">
+    <rect x="470" y="42" width="260" height="76" rx="24" fill="url(#p)"/>
+    <text x="600" y="88" text-anchor="middle" fill="#fff" font-size="28" font-weight="900">Agent 执行者</text>
+    <g stroke="#41c7e8" stroke-width="4" opacity="0.75" fill="none">
+      <path d="M600 118v68" fill="none"/><path d="M600 186H250v58" fill="none"/><path d="M600 186h350v58" fill="none"/><path d="M600 186v58" fill="none"/>
+    </g>
+    <g fill="#fff" stroke="#b9e9f7" stroke-width="2">
+      <rect x="90" y="244" width="300" height="126" rx="26"/>
+      <rect x="450" y="244" width="300" height="126" rx="26"/>
+      <rect x="810" y="244" width="300" height="126" rx="26"/>
+    </g>
+    <g text-anchor="middle">
+      <text x="240" y="292" fill="#1476ff" font-size="28" font-weight="900">MCP</text>
+      <text x="600" y="292" fill="#1476ff" font-size="28" font-weight="900">Tool</text>
+      <text x="960" y="292" fill="#1476ff" font-size="28" font-weight="900">Skill</text>
+      <text x="240" y="328" fill="#526174" font-size="18">连接系统和数据</text>
+      <text x="600" y="328" fill="#526174" font-size="18">执行具体动作</text>
+      <text x="960" y="328" fill="#526174" font-size="18">沉淀岗位作业流程</text>
+    </g>
+    <rect x="245" y="414" width="710" height="54" rx="20" fill="#f8fcff" stroke="#b9e9f7"/>
+    <text x="600" y="449" text-anchor="middle" fill="#132238" font-size="22" font-weight="800">产品判断：接入什么系统？允许什么动作？哪些步骤必须人工确认？</text>
+  </g>
+</svg>
