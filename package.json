@@ -12,7 +12,7 @@
     "test:visual": "playwright test tests/home-hero-layout.regression-1.spec.mjs tests/showcase-grid-empty-tracks.regression-1.spec.mjs --project=desktop"
   },
   "devDependencies": {
-    "@playwright/test": "1.55.0",
+    "@playwright/test": "1.65.2",
     "vitepress": "^1.6.4"
   },
   "dependencies": {
