@@ -95,8 +95,8 @@ for (const route of routes) {
       await image.scrollIntoViewIfNeeded()
       await expect.poll(() => image.evaluate((element) => element.complete && element.naturalWidth > 0)).toBeTruthy()
     }
-    const brokenImages = await page.locator('img').evaluateAll((images) => images.filter((image) => !image.complete || image.naturalWidth === 0).length)
-    expect(brokenImages).toBe(0)
+    // Images outside the article body may still be loading; poll so a slow load is not reported as broken.
+    await expect.poll(() => page.locator('img').evaluateAll((images) => images.filter((image) => !image.complete || image.naturalWidth === 0).length)).toBe(0)
     const contentImageIssues = await contentImages.evaluateAll((images) => images.map((image) => ({
       src: image.getAttribute('src'),
       hasAlt: image.hasAttribute('alt'),
