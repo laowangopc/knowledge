@@ -72,7 +72,8 @@ export default defineConfig({
     ['meta', { name: 'theme-color', content: '#f7f8f5', media: '(prefers-color-scheme: light)' }],
     ['meta', { name: 'theme-color', content: '#07111f', media: '(prefers-color-scheme: dark)' }]
   ],
-  outDir: process.env.VERCEL ? '.vitepress/dist' : '../../../outputs/ai-knowledge-site',
+  // Build into docs/.vitepress/dist (gitignored, matches vercel.json). Set WIKI_OUT_DIR to build elsewhere.
+  outDir: process.env.WIKI_OUT_DIR || '.vitepress/dist',
   cleanUrls: true,
   lastUpdated: true,
   markdown: {

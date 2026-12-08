@@ -17,6 +17,8 @@ npm run docs:dev
 
 构建：`npm run docs:build`；内容测试：`npm run test:training`。
 
+构建产物默认输出到 `docs/.vitepress/dist`（与 Vercel 一致）。如需输出到其他目录，设置环境变量 `WIKI_OUT_DIR`，建议使用绝对路径（相对路径以 `docs/` 为基准），例如：`WIKI_OUT_DIR=/srv/wiki/site npm run docs:build`。
+
 ## 版本与验证边界
 
 本仓库保存当前知识站源码，包含尚未发布生产的后续内容候选。提交 GitHub 不代表网站已部署。
